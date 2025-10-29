@@ -1,0 +1,88 @@
+===============================================
+AI DATASHEET GENERATOR - SETUP INSTRUCTIONS
+===============================================
+
+QUICK START (5 minutes):
+-----------------------
+
+1. INSTALL PYTHON DEPENDENCIES
+   -------------------------------
+   Open Terminal/Command Prompt in this folder and run:
+   
+   # For Mac/Linux:
+   python3 -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+   
+   # For Windows:
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+
+2. SETUP API KEYS
+   --------------
+   a) Copy .env.example to .env:
+      
+      # Mac/Linux:
+      cp .env.example .env
+      
+      # Windows:
+      copy .env.example .env
+   
+   b) Edit .env file and add your API keys:
+      
+      OPENAI_API_KEY=sk-your-key-here
+      GEMINI_API_KEY=your-key-here
+   
+   c) Get API keys from:
+      - OpenAI: https://platform.openai.com/api-keys
+      - Gemini: https://makersuite.google.com/app/apikey
+
+
+3. RUN THE APPLICATION
+   --------------------
+   In Terminal/Command Prompt:
+   
+   streamlit run app2.py
+   
+   The app will open in your browser automatically!
+
+
+USAGE:
+------
+1. Upload a reference PDF
+2. Enter target model name
+3. Click "Generate AI Content"
+4. Go to "Manual Positioning" tab
+5. Assign images to sections
+6. Click "Build PDF Now"
+7. Download your datasheet!
+
+
+TROUBLESHOOTING:
+----------------
+- "Module not found": Run pip install -r requirements.txt
+- "API key error": Check .env file
+- "Images missing": See TROUBLESHOOTING_IMAGES.md
+
+
+FILES INCLUDED:
+---------------
+✅ app2.py                      - Main application
+✅ manual_positioning.py        - Image positioning
+✅ requirements.txt             - Dependencies
+✅ blue_geometric_header.png    - Default header
+✅ .env.example                 - API keys template
+✅ README.md                    - Full documentation
+✅ PROJECT_STATUS.md            - Project overview
+✅ TROUBLESHOOTING_IMAGES.md    - Image help
+✅ MULTIPLE_IMAGES_GUIDE.md     - Multiple images guide
+
+
+SUPPORT:
+--------
+Read README.md for detailed documentation
+Check PROJECT_STATUS.md for file overview
+
+===============================================

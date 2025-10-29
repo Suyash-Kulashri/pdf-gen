@@ -1,0 +1,147 @@
+===============================================
+AI DATASHEET GENERATOR V2.0 - SETUP GUIDE
+===============================================
+
+🎉 NEW IN V2.0:
+- Wizard-based UI (not overwhelming anymore!)
+- Fixed blue header on last page
+- Multiple images per section
+- Better image management
+- No more deprecation warnings
+
+QUICK SETUP (5 minutes):
+------------------------
+
+1. INSTALL DEPENDENCIES
+   --------------------
+   Open Terminal in this folder:
+   
+   # Mac/Linux:
+   python3 -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+   
+   # Windows:
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+
+2. SETUP API KEYS
+   --------------
+   a) Copy template:
+      Mac/Linux: cp .env.example .env
+      Windows: copy .env.example .env
+   
+   b) Edit .env file:
+      OPENAI_API_KEY=sk-your-actual-key-here
+      GEMINI_API_KEY=your-actual-key-here
+   
+   c) Get keys:
+      - OpenAI: https://platform.openai.com/api-keys
+      - Gemini: https://makersuite.google.com/app/apikey
+
+
+3. RUN THE APP
+   -----------
+   streamlit run app2.py
+   
+   Opens at: http://localhost:8501
+
+
+USING THE WIZARD:
+-----------------
+
+Step 1: SELECT HEADER IMAGE
+   - Click thumbnail to choose header
+   - Click [Next ➡️]
+
+Step 2: EXCLUDE UNWANTED IMAGES
+   - Click [⛔ Exclude] on small/unwanted images
+   - Or use [✅ Include All] / [⛔ Exclude All]
+   - Click [Next ➡️]
+
+Step 3: ASSIGN IMAGES TO SECTIONS
+   - One section at a time (not overwhelming!)
+   - Click [➕ Add] under images you want
+   - Use [⏭️ Skip] to skip sections
+   - Click [Next ➡️] for each section
+
+Step 4: REVIEW & BUILD
+   - Review all assignments
+   - Click [📄 Build PDF Now]
+   - Download your datasheet!
+
+
+TIPS:
+-----
+
+TIP 1: Many Images (50+)?
+   → Step 2: Click "Exclude All"
+   → Then include only 10-15 you want
+   → Step 3 shows only included images (clean!)
+
+TIP 2: Multiple Views?
+   → Step 3: Click images in order
+   → Front, Side, Top, Back
+   → All appear together in PDF
+
+TIP 3: Made a Mistake?
+   → Use [⬅️ Previous] button
+   → Won't lose your work
+
+TIP 4: Want to Skip?
+   → Use [⏭️ Skip Section] button
+   → Faster workflow
+
+
+TROUBLESHOOTING:
+----------------
+
+Issue: Module not found
+Fix: pip install -r requirements.txt
+
+Issue: API key error
+Fix: Check .env file has actual keys (not template)
+
+Issue: Images missing in PDF
+Fix: Check they're not excluded in Step 2
+
+Issue: Blue header missing on last page
+Fix: Ensure blue_geometric_header.png exists in this folder
+
+Issue: Wizard not showing
+Fix: Ensure wizard_positioning.py exists in this folder
+
+
+FILES IN THIS PACKAGE:
+----------------------
+✅ app2.py                      - Main application
+✅ wizard_positioning.py        - Wizard UI (NEW!)
+✅ requirements.txt             - Dependencies
+✅ blue_geometric_header.png    - Header image (FIXED!)
+✅ .env.example                 - API keys template
+✅ README.md                    - Full documentation
+✅ WIZARD_UI_GUIDE.md           - Wizard guide
+✅ BLUE_HEADER_FIX.md           - Technical fix details
+✅ TROUBLESHOOTING_IMAGES.md    - Image help
+✅ SETUP_INSTRUCTIONS.txt       - This file
+
+
+COST:
+-----
+~$0.10-0.20 per datasheet
+Much cheaper than manual work!
+
+
+SUPPORT:
+--------
+Read README.md for detailed documentation
+Check WIZARD_UI_GUIDE.md for wizard help
+See TROUBLESHOOTING_IMAGES.md for image issues
+
+===============================================
+VERSION: 2.0
+RELEASED: October 29, 2025
+STATUS: Production Ready ✅
+===============================================
